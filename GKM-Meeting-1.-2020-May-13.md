@@ -1,4 +1,4 @@
-[[return to GKN Home|GKN Home]]
+[[return to GKM Wiki Home|GKM Wiki Home]]
 
 # Details
 
@@ -6,4 +6,4 @@
 
 # Notes
 
-[[return to GKN Home|GKN Home]]
+[[return to GKM Wiki Home|GKM Wiki Home]]
