@@ -8,7 +8,7 @@
 # Agenda
 * **Objective:** self-organize, discuss progress, plan next steps
 1. Welcome
-2. Activity Roundtable: Text-mining (BGS), Consistency-checking (GSC), Ontology (GSC), Repository (GA)
+2. Roundtable: Text-mining (BGS), Consistency-checking (GSC), Ontology (GSC), Repository (GA)
 3. Ontology
     * Overview
     * Next steps: documentation, testing (volunteers)
