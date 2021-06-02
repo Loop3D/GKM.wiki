@@ -16,7 +16,7 @@
 * [[2021 Mar 3/4 (17:00 Ottawa - Monthly)|GKM Meeting 9. 2021 Mar 3/4]]
 * [[2021 Apr 7   (8:00 Ottawa - Monthly)|GKM Meeting 10. 2021 Apr 7]]
 * [[2021 May 5/6 (17:00 Ottawa - Monthly)|GKM Meeting 11. 2021 May 5/6]]
-* [[2021 Jun 2   (8:00 Ottawa - Monthly)|GKM Meeting 12. 2021 Jun 2]]
+* [[2021 Jun 9   (8:00 Ottawa - Monthly)|GKM Meeting 12. 2021 Jun 9]]
 * [[2021 Sep 8/9 (17:00 Ottawa - Monthly)|GKM Meeting 13. 2021 Sept 8/9]]
 * [[2021 Oct 6   (8:00 Ottawa - Monthly)|GKM Meeting 14. 2021 Oct 6]]
 * [[2021 Nov 3/4 (17:00 Ottawa - Monthly)|GKM Meeting 15. 2021 Nov 3/4]]
